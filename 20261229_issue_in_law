@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>個人提供訂閱制服務的法律與稅務指南（臺灣）</title>
+    <style>
+        :root {
+            --primary-color: #1e40af;
+            --secondary-color: #3b82f6;
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #475569;
+            --border-color: #e2e8f0;
+            --accent-bg: #eff6ff;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 820px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            padding: 2.5rem 3rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+            border: 1px solid var(--border-color);
+        }
+        header {
+            border-bottom: 2px solid var(--border-color);
+            padding-bottom: 1.5rem;
+            margin-bottom: 2rem;
+        }
+        h1 {
+            font-size: 1.85rem;
+            color: var(--primary-color);
+            margin-bottom: 0.75rem;
+            line-height: 1.3;
+        }
+        .lead {
+            font-size: 1.05rem;
+            color: var(--text-muted);
+        }
+        .lead strong {
+            color: var(--text-main);
+        }
+        section {
+            margin-bottom: 2.25rem;
+        }
+        h2 {
+            font-size: 1.35rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+            padding-left: 0.75rem;
+            border-left: 4px solid var(--secondary-color);
+        }
+        p {
+            margin-bottom: 0.85rem;
+        }
+        ul {
+            padding-left: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        li {
+            margin-bottom: 0.65rem;
+        }
+        li strong {
+            color: #0f172a;
+        }
+        a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px dashed var(--secondary-color);
+            transition: all 0.2s ease;
+        }
+        a:hover {
+            color: var(--primary-color);
+            border-bottom-style: solid;
+        }
+        .ref-box {
+            background-color: var(--accent-bg);
+            border: 1px solid #bfdbfe;
+            border-radius: 8px;
+            padding: 1.25rem 1.5rem;
+            margin-top: 2rem;
+        }
+        .ref-box h3 {
+            font-size: 1.1rem;
+            color: var(--primary-color);
+            margin-bottom: 0.65rem;
+        }
+        .ref-box ul {
+            margin-bottom: 0;
+        }
+        footer {
+            margin-top: 2.5rem;
+            padding-top: 1.25rem;
+            border-top: 1px solid var(--border-color);
+            font-size: 0.875rem;
+            color: var(--text-muted);
+            text-align: center;
+        }
+        @media (max-width: 640px) {
+            .container {
+                padding: 1.5rem;
+            }
+            h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>個人身分提供訂閱制服務：法律與稅務規範指南</h1>
+        <p class="lead">
+            在臺灣以<strong>個人身分提供訂閱制服務</strong>，雖然初期不一定要成立公司，但因為訂閱制屬於「持續性、營利性」的交易行為，法律上會被認定為<strong>營業人</strong>與<strong>企業經營者</strong>。以下為最核心的四大法規重點整理：
+        </p>
+    </header>
+
+    <main>
+        <section>
+            <h2>1. 稅務與營業登記（國稅局規範）</h2>
+            <p>
+                只要是透過網路銷售貨物或勞務（如付費電子報、線上課程、軟體工具、會員專屬內容等），皆須依循<a href="https://nat.gov.tw" target="_blank" rel="noopener noreferrer">財政部稅務入口網－網路交易課稅專區</a>之規定辦理：
+            </p>
+            <ul>
+                <li><strong>稅籍登記門檻</strong>：純網路銷售且無實體店面、無僱用人員時，<strong>銷售勞務（多數數位內容與服務屬此類）當月銷售額達 5 萬元</strong>，或<strong>銷售貨物達 10 萬元</strong>，就必須向國稅局辦理「稅籍登記」（通常需設立行號或公司）。</li>
+                <li><strong>營業稅課徵</strong>：達起徵點但每月銷售額未滿 20 萬元，國稅局會按季查定課徵 <strong>1% 營業稅</strong>；若平均每月銷售額超過 <strong>20 萬元</strong>，則必須開立統一發票（稅率 <strong>5%</strong>）。</li>
+                <li><strong>個人綜合所得稅</strong>：即使月營收未達 5 萬元免辦稅籍登記，這筆收入仍屬於「營利所得」或「執行業務所得」，隔年 5 月報稅時必須併入個人綜合所得總額申報。</li>
+                <li><strong>網紅與創作者分潤新制</strong>：若透過 YouTube、Patreon、PressPlay 等平臺取得訂閱分潤，只要境內觀眾收看並達上述起徵點，同樣須辦理稅籍登記並依境內外觀眾比例申報營業稅。</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>2. 消費者保護法（退費與續約規定）</h2>
+            <p>
+                訂閱制因具有定期扣款特性，個人只要以提供服務為經常性業務，即受<a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">《消費者保護法》</a>規範：
+            </p>
+            <ul>
+                <li><strong>七日猶豫期與例外</strong>：網路交易原則上享有首次訂閱後 7 日內無條件解約退費。但若提供的是「非以有形媒介提供之數位內容」（如線上影音、電子書）或「一經提供即為完成之線上服務」，只要在<strong>消費者購買前有明確告知不適用七日猶豫期並取得同意</strong>，即可合法排除 7 日退費限制（詳見<a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">《通訊交易解除權合理例外情事適用準則》</a>）。</li>
+                <li><strong>禁止「預設同意」自動續約</strong>：主管機關針對電商與訂閱制強化了規範，<strong>嚴禁在條款中預設勾選「同意自動續約」</strong>，也禁止規定「續約扣款前不另行通知」。</li>
+                <li><strong>資訊揭露與取消機制</strong>：在用戶付款前，必須清楚標示<strong>訂閱週期、扣款金額、續約方式及明確的取消路徑</strong>，且取消訂閱的流程不能刻意刁難（例如不能要求只能打電話或寄實體信才能退訂）。</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. 個人資料保護法（隱私權政策）</h2>
+            <p>
+                收取訂戶的姓名、Email、聯絡方式或金流資訊，即受<a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">《個人資料保護法》</a>規範：
+            </p>
+            <ul>
+                <li><strong>告知義務</strong>：在用戶註冊或訂閱頁面，必須提供「隱私權保護政策」，明確告知蒐集個資的目的、資料利用的期間、地區、對象及方式。</li>
+                <li><strong>資安維護</strong>：個人經營者須採取適當的安全維護措施（例如使用合規的第三方金流如綠界、藍新或 Stripe 處理信用卡資訊，切勿自行在資料庫儲存用戶信用卡號），避免個資外洩承擔民事賠償與行政罰鍰。</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>4. 智慧財產權與特定行業法規</h2>
+            <ul>
+                <li><strong>內容版權</strong>：訂閱制提供的圖文、影音、程式碼或教材，必須確保擁有完整著作權或合法商業授權（如字體、背景音樂、圖庫），避免觸犯<a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">《著作權法》</a>。</li>
+                <li><strong>特許或專業資格</strong>：若訂閱內容涉及<strong>投資理財建議</strong>（如報明牌、帶單，可能觸犯<a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">《證券投資信託及顧問法》</a>）、<strong>醫療保健諮詢</strong>或<strong>法律諮詢</strong>，個人在無相關執照或公司特許資格下收費提供服務，將面臨嚴重的刑事與行政責任。</li>
+            </ul>
+        </section>
+
+        <aside class="ref-box">
+            <h3>官方參考法規與資源連結彙整</h3>
+            <ul>
+                <li><a href="https://nat.gov.tw" target="_blank" rel="noopener noreferrer">財政部稅務入口網－網路交易課稅專區（賣家注意事項）</a></li>
+                <li><a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">全國法規資料庫－消費者保護法</a></li>
+                <li><a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">全國法規資料庫－通訊交易解除權合理例外情事適用準則</a></li>
+                <li><a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">全國法規資料庫－個人資料保護法</a></li>
+                <li><a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">全國法規資料庫－著作權法</a></li>
+                <li><a href="https://moj.gov.tw" target="_blank" rel="noopener noreferrer">全國法規資料庫－證券投資信託及顧問法</a></li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <p>註：本文件僅供一般法律與稅務知識參考，實際個案執行建議諮詢專業會計師或律師。</p>
+    </footer>
+</div>
+
+</body>
+</html>
